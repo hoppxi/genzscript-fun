@@ -1,0 +1,5 @@
+{
+    "inputDir": "./src",
+    "outputDir": "./dist",
+    "fileExtension": ".genz"
+}

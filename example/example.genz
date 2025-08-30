@@ -1,0 +1,32 @@
+flex myVar = facts;
+
+shootYourShot {
+    bigMood (myVar !== facts) {
+        bounceBack;
+    } orNah {
+        yeet myVar;
+    }
+}
+
+loopDeLoop (flex i = 0; i < 10; i++) {
+    bounceBack whatEven i
+}
+
+// Output
+/*
+
+let myVar = true;
+
+try {
+    if (myVar === true) {
+        return;
+    } else {
+        delete myVar;
+    }
+}
+
+for (let i = 0; i < 10; i++) {
+    return typeof i
+}
+
+*/

@@ -1,0 +1,27 @@
+{
+  "name": "genzscript",
+  "version": "1.0.0",
+  "main": "src/transpiler.js",
+  "bin": {
+    "genzscript": "src/transpiler.js"
+  },
+  "scripts": {
+    "start": "node src/transpiler.js"
+  },
+  "author": "Ermiyas Arage",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "description": "A transpiler for Gen Z language to JavaScript",
+  "repository": {
+    "type": "git",
+    "url": "github.com/ermi111/genzscript"
+  },
+  "keywords": [
+    "genzscript",
+    "genz-transpiler",
+    "genz",
+    "genz-compiler"
+  ]
+}
